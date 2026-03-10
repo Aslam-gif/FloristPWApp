@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <title>Collections | Bloom & Stem</title>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="collections.html" style="color: var(--dark-pink);">Shop</a>
+    <a href="cart.html">Cart</a>
+  </nav>
+
+  <div class="container">
+    <h1>Our Seasonal Collections</h1>
+    <p>Hand-picked blooms for every occasion.</p>
+
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?auto=format&fit=crop&w=500&q=80" alt="Pink Peonies">
+        <h3>Soft Peony Dream</h3>
+        <p>$55.00</p>
+        <button onclick="addToCart('Soft Peony Dream', 55)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1591880911058-32263ac40d9b?auto=format&fit=crop&w=500&q=80" alt="White Roses">
+        <h3>Classic White Roses</h3>
+        <p>$45.00</p>
+        <button onclick="addToCart('Classic White Roses', 45)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=500&q=80" alt="Wildflowers">
+        <h3>Wild Meadow Mix</h3>
+        <p>$35.00</p>
+        <button onclick="addToCart('Wild Meadow Mix', 35)">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

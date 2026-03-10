@@ -1,0 +1,199 @@
+/* This centers the content block itself */
+.container {
+  max-width: 600px;
+  margin: 0 auto; /* Centers the div in the middle of the page */
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers children horizontally */
+  justify-content: center;
+  text-align: center;
+}
+
+/* This ensures the list items inside the cart are also centered and look like cards */
+#cart-items li {
+  list-style: none;
+  background: white;
+  margin: 10px 0;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+/* Update your existing style.css with these centering rules */
+
+.container {
+  max-width: 800px;
+  margin: 0 auto; /* Centers the whole block on the screen */
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers items horizontally */
+  text-align: center;
+}
+
+/* Center the navigation links */
+nav {
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  gap: 30px;
+  height: 60px;
+}
+
+/* Center the Grid itself */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  justify-content: center; /* Centers cards if there's extra space */
+  padding: 20px;
+  width: 100%;
+}
+
+/* --- Root Variables for easy color changes --- */
+:root {
+  --primary-pink: #f8bbd0;
+  --dark-pink: #f48fb1;
+  --soft-green: #e8f5e9;
+  --text-dark: #4a4a4a;
+  --bg-white: #ffffff;
+  --shadow: 0 8px 30px rgba(0,0,0,0.05);
+}
+
+/* --- Global Reset & Typography --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #fffafb; /* Very light pink tint */
+  color: var(--text-dark);
+  line-height: 1.6;
+  padding-bottom: 80px; /* Space for mobile nav */
+}
+
+/* --- Navigation --- */
+nav {
+  background: var(--bg-white);
+  padding: 1.2rem;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+nav a:hover {
+  color: var(--dark-pink);
+}
+
+/* --- Headers --- */
+h1, h2, h3 {
+  font-family: 'Georgia', serif; /* Gives it a premium boutique feel */
+  margin: 20px 0;
+  color: #333;
+}
+
+/* --- The Grid (Collections Page) --- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.card {
+  background: var(--bg-white);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease;
+  padding-bottom: 15px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card h3 {
+  font-size: 1.1rem;
+  margin: 10px 0 5px;
+}
+
+.card p {
+  color: var(--dark-pink);
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* --- Buttons --- */
+button {
+  background: var(--primary-pink);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 50px; /* Pill shape */
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 10px rgba(248, 187, 208, 0.4);
+}
+
+button:hover {
+  background: var(--dark-pink);
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* --- Cart & Lists --- */
+#cart-items {
+  list-style: none;
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+#cart-items li {
+  background: white;
+  margin-bottom: 10px;
+  padding: 15px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: var(--shadow);
+}
+
+/* --- Mobile Specifics (PWA Feel) --- */
+@media (max-width: 600px) {
+  h1 { font-size: 1.8rem; }
+  .grid { grid-template-columns: 1fr 1fr; gap: 10px; padding: 10px; }
+}
